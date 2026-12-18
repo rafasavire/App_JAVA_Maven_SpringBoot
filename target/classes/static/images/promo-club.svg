@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
+  <defs>
+    <linearGradient id="p2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11998e"/>
+      <stop offset="100%" stop-color="#38ef7d"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" rx="16" fill="url(#p2)"/>
+  <circle cx="520" cy="240" r="110" fill="#0a2540" fill-opacity="0.1"/>
+  <!-- Maleta / Etiqueta VIP -->
+  <g transform="translate(425, 65)" stroke="#ffffff" stroke-width="3" fill="none" opacity="0.9">
+    <rect x="10" y="40" width="90" height="130" rx="12"/>
+    <path d="M35,40 L35,15 Q55,5 75,15 L75,40"/>
+    <line x1="35" y1="40" x2="35" y2="170"/>
+    <line x1="75" y1="40" x2="75" y2="170"/>
+  </g>
+  <text x="36" y="75" fill="#0a2540" font-family="Arial, sans-serif" font-weight="bold" font-size="16" letter-spacing="2">CLUB SKYLINE PLUS</text>
+  <text x="36" y="125" fill="#ffffff" font-family="Arial, sans-serif" font-weight="bold" font-size="34">Equipaje Gratis</text>
+  <text x="36" y="165" fill="#f0fff4" font-family="Arial, sans-serif" font-size="18">Facturación prioritaria y sala VIP incluida</text>
+  <rect x="36" y="205" width="165" height="42" rx="21" fill="#0a2540"/>
+  <text x="64" y="232" fill="#ffffff" font-family="Arial, sans-serif" font-weight="bold" font-size="15">ÚNETE AHORA</text>
+</svg>

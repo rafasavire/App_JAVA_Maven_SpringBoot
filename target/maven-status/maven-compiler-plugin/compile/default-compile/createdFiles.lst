@@ -1,0 +1,4 @@
+com\ejemplo\vuelos\model\Vuelo.class
+com\ejemplo\vuelos\repository\VueloRepository.class
+com\ejemplo\vuelos\VuelosLandingApplication.class
+com\ejemplo\vuelos\controller\VueloController.class

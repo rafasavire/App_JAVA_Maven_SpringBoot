@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a2540"/>
+      <stop offset="50%" stop-color="#14497a"/>
+      <stop offset="100%" stop-color="#ff7e5f"/>
+    </linearGradient>
+    <linearGradient id="sunGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#feb47b" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ff7e5f" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="520" fill="url(#skyGrad)"/>
+  <circle cx="1150" cy="360" r="220" fill="url(#sunGlow)"/>
+  <!-- Nubes estilizadas -->
+  <path d="M0,430 Q200,370 420,420 T880,410 T1440,390 L1440,520 L0,520 Z" fill="#ffffff" fill-opacity="0.12"/>
+  <path d="M0,460 Q320,410 640,450 T1240,440 T1440,460 L1440,520 L0,520 Z" fill="#ffffff" fill-opacity="0.2"/>
+  <!-- Estela y silueta de avión -->
+  <path d="M180,310 Q600,260 1050,150" stroke="#ffffff" stroke-width="3" stroke-dasharray="10,8" fill="none" opacity="0.6"/>
+  <g transform="translate(1060, 145) rotate(-14)">
+    <path d="M0,0 L45,-8 L75,-25 L82,-22 L62,-4 L95,-2 L108,-12 L114,-10 L105,3 L114,16 L108,18 L95,8 L62,10 L82,28 L75,31 L45,14 L0,6 Z" fill="#ffffff"/>
+  </g>
+</svg>
